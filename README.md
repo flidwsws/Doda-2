@@ -87,8 +87,6 @@
 - `tests/game.cjs` — проверка игровых механик и прохождения кампании.
 - `scripts/build-offline.py` — сборщик локальной версии.
 - `.openai/hosting.json` — конфигурация Sites.
-
-   ,m;mmlml
   
 
 
